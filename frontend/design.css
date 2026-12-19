@@ -1,0 +1,31 @@
+.design-header { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 14px; padding: 10px 16px; background: white; border-bottom: 1px solid #ddd; }
+.design-header strong { flex: 1; }
+.design-workspace { display: grid; grid-template-columns: 220px minmax(0,1fr); gap: 18px; max-width: 1200px; margin: 16px auto; padding: 0 14px; }
+.design-tools,.design-canvas { min-width: 0; }
+.design-tools { background: white; border-radius: 12px; padding: 14px; height: max-content; }
+.design-tools h2,.design-canvas h1 { margin: 0 0 10px; font-size: 20px; }
+.design-tools p { font-size: 13px; color: #666; line-height: 1.5; }
+.design-tools button,.block-controls button,.slot-controls button,.add-slot button { border: 1px solid #ddd; background: white; border-radius: 7px; padding: 8px 10px; cursor: pointer; }
+.design-tools button { display: block; width: 100%; margin: 7px 0; text-align: left; }
+.design-block { background: #fff; border: 1px solid #ddd; border-radius: 12px; padding: 12px; margin: 10px 0; }
+.block-controls,.slot-controls,.add-slot { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.block-controls strong { flex: 1; }
+.drag-handle { cursor: grab; color: #777; padding: 6px; user-select: none; }
+.design-block label,.design-slot label { display: block; font-size: 12px; color: #555; margin: 7px 0; }
+.design-block input:not([type=file]):not([type=checkbox]),.design-block select { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 6px; background: white; }
+.design-slots { display: grid; grid-template-columns: repeat(var(--cols,2),minmax(0,1fr)); gap: 9px; margin: 10px 0; }
+.design-slots.row { display: flex; overflow-x: auto; }
+.design-slots.row .design-slot { flex: 0 0 170px; }
+.design-slot { min-width: 0; border: 1px solid #e5e5e5; border-radius: 8px; padding: 8px; background: #fafafa; }
+.design-slot img { display: block; width: 100%; height: 110px; object-fit: contain; border-radius: 6px; background: #eee; }
+.design-slot .slot-placeholder,.banner-placeholder { display: grid; place-items: center; min-height: 70px; background: #eceaf3; color: #57456a; border-radius: 7px; }
+.banner-placeholder { background: linear-gradient(110deg,#17172c,#762b5c); color: white; margin: 10px 0; }
+.slot-controls button,.block-controls button,.add-slot button { font-size: 12px; padding: 5px 8px; }
+#designMessage { overflow-wrap: anywhere; }
+@media(max-width:700px) {
+  .design-workspace { display: block; padding: 0 9px; }
+  .design-tools { margin-bottom: 14px; }
+  .design-header { gap: 8px; padding: 8px; font-size: 13px; }
+  .design-header .btn { padding: 8px; }
+  .design-slots { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}

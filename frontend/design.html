@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Thiết kế trang chủ</title>
+  <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/design.css">
+</head>
+<body>
+  <header class="design-header"><a href="/admin">‹ Quản trị</a><strong>Thiết kế trang chủ</strong><button id="publish" class="btn primary">Lưu bố cục</button></header>
+  <main class="design-workspace">
+    <aside class="design-tools">
+      <h2>Thêm khung</h2>
+      <p>Kéo các khung để đổi vị trí. Chọn sản phẩm hoặc tải ảnh vào từng khung.</p>
+      <button data-add="banner">＋ Banner</button>
+      <button data-add="grid">＋ Lưới sản phẩm / ảnh</button>
+      <button data-add="row">＋ Hàng cuộn ngang</button>
+      <button id="resetLayout">Bố cục ban đầu</button>
+      <p id="designMessage" role="status"></p>
+    </aside>
+    <section class="design-canvas"><h1>Xem và sắp xếp</h1><div id="blocks"></div></section>
+  </main>
+  <script src="/design.js" defer></script>
+</body>
+</html>

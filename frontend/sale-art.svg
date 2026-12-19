@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 360" fill="none">
+  <defs>
+    <radialGradient id="ball" cx=".27" cy=".18" r=".95">
+      <stop stop-color="#c9fff3"/><stop offset=".2" stop-color="#63d8df"/>
+      <stop offset=".48" stop-color="#6889d5"/><stop offset=".75" stop-color="#a361b3"/><stop offset=".91" stop-color="#f483a1"/><stop offset="1" stop-color="#ffd298"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#70f3ec"/><stop offset=".47" stop-color="#ac9fe8"/><stop offset=".8" stop-color="#ffb6b5"/><stop offset="1" stop-color="#f4a96b"/>
+    </linearGradient>
+    <linearGradient id="letters" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff9dc"/><stop offset=".45" stop-color="#ffe0ac"/><stop offset="1" stop-color="#eaa6a5"/>
+    </linearGradient>
+    <linearGradient id="gift" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffb6c6"/><stop offset="1" stop-color="#b66bd5"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="13"/></filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="5"/></filter>
+    <g id="spark"><path d="M0-13Q2-2 11 0Q2 2 0 13Q-2 2-11 0Q-2-2 0-13" fill="#ffd49d"/></g>
+    <g id="present">
+      <path d="M-20-3 0 3 0 28-20 21Z" fill="#bd6da9"/><path d="M0 3 21-4 21 20 0 28Z" fill="url(#gift)"/>
+      <path d="M-23-10 0-3 24-11 1-18Z" fill="#ffc1ce"/><path d="M-23-10 0-3 0 5-23-2Z" fill="#e588b7"/><path d="M0-3 24-11 24-3 0 5Z" fill="#f9a2bc"/>
+      <path d="M-5-14 2-16 9-13 2-11Z M-5-14 2-11 2 27-5 25Z" fill="#ffe0a2"/>
+      <path d="M1-16C-22-37-19-11 1-16C19-40 24-18 1-16" stroke="#ffc3a2" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="ticket">
+      <path d="M-23-12H23V-5a6 6 0 0 0 0 12v5h-46V6a6 6 0 0 0 0-12Z" fill="#ffc795"/>
+      <path d="M-13-10V10" stroke="#eb7895" stroke-width="2" stroke-dasharray="3 3"/>
+      <text x="3" y="7" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#d95c82">%</text>
+    </g>
+  </defs>
+  <circle cx="241" cy="177" r="117" fill="#b96bd5" opacity=".32" filter="url(#glow)"/>
+  <ellipse cx="236" cy="177" rx="145" ry="148" stroke="url(#ring)" stroke-width="2" opacity=".55" transform="rotate(-20 236 177)"/>
+  <ellipse cx="238" cy="189" rx="179" ry="52" stroke="url(#ring)" stroke-width="5" opacity=".7" transform="rotate(-20 238 189)"/>
+  <circle cx="239" cy="175" r="112" fill="url(#ball)"/>
+  <path d="M146 140Q172 73 245 72Q190 87 161 142" fill="#d0fff1" opacity=".27"/>
+  <g transform="rotate(9 239 175)" font-family="Arial Black,Arial,sans-serif" font-weight="900" text-anchor="middle" letter-spacing="2">
+    <g fill="#b66d93" stroke="#b66d93" stroke-width="3" paint-order="stroke" transform="translate(2 5)">
+      <text x="239" y="166" font-size="48">SALE</text><text x="239" y="218" font-size="59">HOT</text>
+    </g>
+    <g fill="url(#letters)" stroke="#fff0c9" stroke-width="1" paint-order="stroke">
+      <text x="239" y="166" font-size="48">SALE</text><text x="239" y="218" font-size="59">HOT</text>
+    </g>
+  </g>
+  <path d="M67 235C93 267 228 248 340 195C378 177 399 157 403 143" stroke="url(#ring)" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+  <use href="#present" transform="translate(101 71) rotate(-13) scale(.9)"/>
+  <use href="#present" transform="translate(98 280) rotate(-10) scale(1.08)"/>
+  <use href="#ticket" transform="translate(361 57) rotate(-42)"/>
+  <use href="#ticket" transform="translate(55 160) rotate(23) scale(.72)"/>
+  <g transform="translate(367 269) rotate(15)">
+    <path d="M-21-13H20L25 24H-25Z" fill="#f4a0ad"/><path d="M-15-12 20-13 25 24-19 25Z" fill="#ffbbab"/>
+    <path d="M-10-13v-9c0-15 19-15 19 0v9" stroke="#ffd2a9" stroke-width="3"/>
+  </g>
+  <use href="#spark" transform="translate(163 35)"/><use href="#spark" transform="translate(405 105) scale(.75)"/>
+  <use href="#spark" transform="translate(32 210) scale(.55)"/><use href="#spark" transform="translate(391 305) scale(.65)"/>
+  <path d="M301 22q-12 9-8 20t-11 18M152 303q-2 14-13 23M314 302q10-6 14 4t13 3" stroke="url(#ring)" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#ffd09a"><circle cx="34" cy="112" r="3"/><circle cx="420" cy="188" r="2"/><circle cx="49" cy="264" r="3"/></g>
+</svg>

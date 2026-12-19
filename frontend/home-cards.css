@@ -1,0 +1,44 @@
+.shop-card { min-width: 0; overflow: hidden; border-radius: 10px; background: #fff; transition: transform .2s ease, box-shadow .2s ease; }
+@media (hover: hover) and (pointer: fine) {
+  .shop-card:hover { transform: translateY(-5px); box-shadow: 0 10px 24px #17152b26; }
+}
+.shop-card:focus-within { box-shadow: 0 5px 16px #17152b20; }
+@media (prefers-reduced-motion: reduce) { .shop-card { transition: none; } }
+.shop-card-media { position: relative; background: #f2f2f2; }
+.shop-card-picture { display: block; overflow: hidden; }
+.shop-card-track { display: flex; width: 100%; transition: transform .45s ease; }
+.shop-card-picture img { display: block; flex: 0 0 100%; width: 100%; min-width: 0; aspect-ratio: 4 / 5; object-fit: cover; }
+@media (prefers-reduced-motion: reduce) { .shop-card-track { transition: none; } }
+.shop-card-media .badge { position: absolute; top: 8px; left: 8px; pointer-events: none; }
+.slide-prev, .slide-next {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  display: grid; place-items: center; width: 30px; height: 30px;
+  border: 0; border-radius: 50%; background: #ffffffdc; color: #202020;
+  font-size: 26px; line-height: 1; padding: 0; cursor: pointer;
+}
+.slide-prev { left: 6px; }
+.slide-next { right: 6px; }
+.slide-count {
+  position: absolute; right: 7px; bottom: 7px; padding: 2px 6px;
+  background: #0008; color: white; border-radius: 10px; font-size: 10px;
+  pointer-events: none;
+}
+.shop-card-body { padding: 10px; }
+.card-colors { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 7px; }
+.card-color {
+  display: grid; place-items: center; border: 1px solid transparent;
+  border-radius: 50%; width: 24px; height: 24px; padding: 2px;
+  background: transparent; cursor: pointer;
+}
+.card-color span { width: 100%; height: 100%; border-radius: 50%; border: 1px solid #0003; }
+.card-color.selected { border-color: #242424; }
+.shop-card-name { display: block; color: #191919; font-size: 14px; line-height: 1.35; }
+.shop-card .card-prices { flex-wrap: wrap; gap: 4px 8px; margin-top: 5px; }
+.card-size { display: flex; align-items: center; gap: 5px; margin-top: 8px; color: #555; font-size: 12px; }
+.card-size select { min-width: 0; max-width: 100%; border: 1px solid #ddd; border-radius: 6px; padding: 4px; background: #fff; font-size: 12px; }
+@media (max-width: 620px) {
+  .shop-card-body { padding: 8px; }
+  .shop-card-name { font-size: 12px; }
+  .card-color { width: 21px; height: 21px; }
+  .slide-prev, .slide-next { width: 25px; height: 25px; font-size: 22px; }
+}

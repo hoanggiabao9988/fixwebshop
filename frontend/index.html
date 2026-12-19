@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15162b">
+  <meta name="description" content="Khám phá sản phẩm nổi bật với giá ưu đãi và đặt hàng nhanh chóng.">
+  <title>Cửa hàng</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/sale-hero.css">
+  <link rel="stylesheet" href="/home-cards.css">
+  <link rel="stylesheet" href="/layout.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="/"><img class="logo-icon" src="/tiktok-shop-icon-new.png" alt=""><img class="logo-wordmark" src="/tiktok-shop-wordmark.png" alt="TikTok Shop"></a>
+    <form class="search-form" action="/" method="get"><input class="search" name="q" placeholder="Tìm sản phẩm bạn yêu thích"><button aria-label="Tìm kiếm">⌕</button></form>
+    <a class="top-link" href="/track">Đơn hàng</a>
+    <a class="cart-link" href="/cart" aria-label="Giỏ hàng">🛒<span id="cart-count">0</span></a>
+  </header>
+  <main class="wrap">
+    <section class="hero sale-hero" id="homeBanner">
+      <div class="sale-hero-copy">
+        <p class="hero-kicker"><span aria-hidden="true">✨</span> MUA SẮM THÔNG MINH</p>
+        <h1>Deal hot, chốt đơn ngay</h1>
+        <p class="hero-description">Sản phẩm được yêu thích · Giao hàng toàn quốc · Thanh toán khi nhận</p>
+        <a href="#products" class="hero-cta">Khám phá ngay <span aria-hidden="true">→</span></a>
+      </div>
+      <img class="sale-hero-art" src="/sale-art.svg" alt="" aria-hidden="true">
+    </section>
+    <div class="section-heading" id="defaultHeading"><div><h2>🔥 Gợi ý hôm nay</h2><p>Ưu đãi nổi bật dành cho bạn</p></div><span class="section-chip">Tất cả sản phẩm</span></div>
+    <div id="products" class="grid"></div>
+    <footer class="site-footer"><p>Đặt hàng nhanh · Hỗ trợ tận tâm</p><a href="/track">Tra cứu đơn hàng</a></footer>
+  </main>
+  <a class="mobile-cart-fab" href="/cart" aria-label="Mở giỏ hàng">🛒<span>Giỏ hàng</span><b id="mobile-cart-count">0</b></a>
+  <script src="/ui.js"></script>
+  <script type="module" src="/app.js"></script>
+  <script src="/storefront.js" defer></script>
+</body>
+</html>
