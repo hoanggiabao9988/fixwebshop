@@ -36,6 +36,16 @@ export function renderStorefrontLayout(root,blocks,products,helpers){
     }
     root.append(section);
   }
+  // Sản phẩm đang bán nhưng chưa được đặt vào bố cục nào (ví dụ vừa thêm trong admin) vẫn phải hiện ở trang chủ.
+  const placed=new Set(blocks.flatMap(b=>(b.items||[]).filter(i=>i.type==='product').map(i=>i.productId)));
+  const missing=products.filter(p=>!placed.has(p.id));
+  if(missing.length){
+    const section=document.createElement('section');section.className='layout-section';
+    const title=document.createElement('h2');title.textContent='Sản phẩm mới';section.append(title);
+    const content=document.createElement('div');content.className='layout-grid';content.style.setProperty('--columns','3');
+    renderHomeCards(content,missing,helpers);
+    section.append(content);root.append(section);
+  }
 }
 function enableRowMotion(row){
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
